@@ -21,6 +21,19 @@ SEW | Vue App Template
 
 ### Acceptance Criteria
 - Vue App is ready to be deployed on a web server.
+
+## User Story 4
+
+*As a frontend developer, I can manage npm dependencies and scripts effectively*
+
+### Acceptance Criteria
+- I can install all project dependencies.
+- I can install new dependencies.
+- I can explain the difference between dependencies and devDependencies.
+- I can explain the purpose and differences between package.json and package-lock.json.
+- I can identify and execute npm scripts defined in package.json.
+- I understand which files related to npm should be commited to version control.
+
   
 ## Skill(s)
 - [npm Basics](https://my.skilldisplay.eu/en/skill/2989/0)
